@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.alethana20.twa",
+        "sha256_cert_fingerprints": ["7D:5F:C9:D7:B1:81:93:87:3E:24:59:A5:CB:BC:B9:62:23:A1:F1:53:ED:BE:95:E0:EB:9F:35:80:9C:BF:5B:F5"]
+      }
+    }]
